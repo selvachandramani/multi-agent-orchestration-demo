@@ -1,0 +1,3 @@
+# No dependencies needed for mock mode (pure standard library).
+# Install this only if you want to run with the real Claude API:
+anthropic>=0.40.0
